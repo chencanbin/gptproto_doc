@@ -1797,7 +1797,7 @@
                     ]
                   }
                 ],
-                "icon": "https://oss.gptproto.com/ai-content/1755520099039-20250818-202809.png"
+                "icon": "https://oss.gptproto.com/ai-draw/AiIcon/DeepSeek.png"
               },
               {
                 "group": "BytePlus",
@@ -2947,7 +2947,7 @@
                     ]
                   }
                 ],
-                "icon": "https://oss.gptproto.com/ai-content/1757932596487-20250915-183623.png"
+                "icon": "https://oss.gptproto.com/ai-draw/AiIcon/MiniMax.png"
               },
               {
                 "group": "Runway",
@@ -3153,7 +3153,7 @@
                     ]
                   }
                 ],
-                "icon": "https://oss.gptproto.com/ai-content/1755663073115-111.png"
+                "icon": "https://oss.gptproto.com/ai-draw/AiIcon/Alibaba.png"
               },
               {
                 "group": "Vidu",
@@ -3330,7 +3330,6 @@
       "facebook": "https://www.facebook.com/gptproto",
       "telegram": "https://t.me/gptproto_official",
       "linkedin": "https://www.linkedin.com/company/109319130/admin/dashboard/",
-      "discord": "https://discord.gg/gptproto",
       "youtube": "https://www.youtube.com/@GPTProto",
       "reddit": "https://www.reddit.com/user/GPT_Proto/"
     }
